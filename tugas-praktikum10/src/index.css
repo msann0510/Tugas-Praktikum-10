@@ -1,0 +1,52 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: #23312e;
+  background: #f3f6f5;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+#root {
+  display: grid;
+  gap: 1.25rem;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem;
+}
+
+.card {
+  padding: 1.75rem;
+  background: #fff;
+  border: 1px solid #e6ece9;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(35, 49, 46, 0.04);
+}
+
+.section-heading {
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid #e9efec;
+}
+
+.section-heading .eyebrow {
+  margin: 0;
+}
+
+.section-heading h2 {
+  margin: 0.1rem 0 0;
+  color: #23312e;
+}
+
+@media (max-width: 520px) {
+  #root {
+    padding: 1.25rem 0.8rem;
+  }
+
+  .card {
+    padding: 1.25rem;
+  }
+}

@@ -1,0 +1,72 @@
+.projects {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.project {
+  padding: 1.1rem;
+  background: #f5f8f7;
+  border: 1px solid #e6ece9;
+  border-radius: 10px;
+}
+
+.project p {
+  margin-top: 0;
+  color: #53615d;
+}
+
+.project-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.4rem;
+  margin-bottom: 0.7rem;
+  font-size: 0.78rem;
+}
+
+.project-category {
+  color: #176b5b;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.status-done,
+.status-progress {
+  padding: 0.15rem 0.5rem;
+  border-radius: 20px;
+}
+
+.status-done {
+  color: #176b5b;
+  background: #e0f2e9;
+}
+
+.status-progress {
+  color: #815d12;
+  background: #fff2cc;
+}
+
+.project .project-title {
+  margin: 0 0 0.5rem;
+  color: #23312e;
+}
+
+.project .project-tech {
+  margin: 0.8rem 0 0;
+  padding-top: 0.65rem;
+  border-top: 1px solid #e1e9e5;
+  font-size: 0.85rem;
+}
+
+.projects-note {
+  margin: 1.25rem 0 0;
+  color: #53615d;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 600px) {
+  .projects {
+    grid-template-columns: 1fr;
+  }
+}
